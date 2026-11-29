@@ -19,6 +19,7 @@ void insertBeginning(int value) {
 }
 
 void insertEnd(int value) {
+    int a;
     Node *temp = new Node(value);
     if (head == NULL) {
         head = temp;
